@@ -1,0 +1,37 @@
+# --- Python / Django ---
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.env
+.env.*
+!.env.example
+!.env.development
+!.env.virtualmin
+*.log
+staticfiles/
+mediafiles/
+media/
+
+# --- Frontend (Node) ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# --- public_html (solo index.php va en el repo; el build de React lo sube el usuario) ---
+public_html/.htaccess
+public_html/index.html
+public_html/assets/
+
+# --- Runtime Gunicorn ---
+gunicorn.pid
+gunicorn.log
+setup_install.log
+
+# --- Sistema ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
